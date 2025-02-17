@@ -2,7 +2,7 @@ Our bounty program is designed to encourage community contributions to OM1 while
 
 ## The Process
 
-You can find currently available bounties on our [issue tracker](https://github.com/OpenmindAGI/OM1/issues?q=is%3Aissue+is%3Aopen+label%3Abounty).
+You can find currently available bounties on our [issue tracker](https://github.com/OpenmindAGI/OM1/issues?q=is%3Aissue+is%3Aopen).
 
 To claim an unclaimed bounty:
 
