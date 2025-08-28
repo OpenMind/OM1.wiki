@@ -9,7 +9,7 @@ To claim an unclaimed bounty:
 1. Comment on the issue requesting assignment
 2. Once assigned, you'll have a reasonable timeframe to complete the work
 3. In order to claim credits to work on the issue, you need to follow following steps
-- Fill out [the Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
+- Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
 - Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n), choose your role as Developer and send a message on the tech-support channel
 Once we establish your identity, we will provide you credits. If you run out of credits, you can ping again on the channel and we will provide more credits
 3. If progress stalls, we may reach out and potentially release the claim
