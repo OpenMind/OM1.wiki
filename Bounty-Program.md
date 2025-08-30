@@ -4,17 +4,15 @@ Our bounty program is designed to encourage community contributions to OM1. It's
 
 You can find currently available bounties on our [issue tracker](https://github.com/OpenmindAGI/OM1/issues?q=is%3Aissue+is%3Aopen).
 
-To claim an unclaimed bounty:
+## Participation and submission Guidelines
 
-- Comment on the issue requesting assignment.
-- Once assigned, you'll have a reasonable timeframe to complete the work. 
-- All contributions must be submitted via GitHub Issues/PRs.
-- Communication and support occur on **Discord**. Reach out to get access to credits.
+- All contributions must be submitted via GitHub Issues/PRs. If there are any changes you will be informed. 
+- Communication and support occur on **Discord** and Telegram. 
+- Reach out if you need credits to get started.
 - In order to claim credits to work on the issue, you need to follow following steps
   - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
   - Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n), choose your role as Developer and send a message on the tech-support channel
   - Once we establish your identity, we will provide you credits. If you run out of credits, you can ping again on the channel and we will provide more credits
-- If progress stalls, we may reach out and potentially release the claim
 - Submit your PR when complete, we'll review and reach out if we need more details
 - After your PR is accepted and merged, you will be communicated through our Discord community.
 
