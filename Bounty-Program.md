@@ -3,18 +3,19 @@ Our bounty program is designed to encourage community contributions to OM1. It's
 ## The Process
 
 You can find currently available bounties on our [issue tracker](https://github.com/OpenmindAGI/OM1/issues?q=is%3Aissue+is%3Aopen).
+Each issue may have different requirements and scope, but the process to participate is consistent.
 
 ## Participation and submission Guidelines
 
 - All contributions must be submitted via GitHub Issues/PRs. If there are any changes you will be informed. 
-- Communication and support occur on **Discord** and Telegram. 
-- Reach out if you need credits to get started.
-- In order to claim credits to work on the issue, you need to follow following steps
+- Communication and support occur on **Discord** and **Telegram**. 
+- If you need credits to get started:
   - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
-  - Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n), choose your role as Developer and send a message on the tech-support channel
-  - Once we establish your identity, we will provide you credits. If you run out of credits, you can ping again on the channel and we will provide more credits
-- Submit your PR when complete, we'll review and reach out if we need more details
-- After your PR is accepted and merged, you will be communicated through our Discord community.
+  - Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n), select the Developer role, and post in the #tech-support channel.
+  - Join the [Telegram group](https://t.me/openminddev)
+  - Once your identity is verified, we’ll provide credits. If you need more later, just ping us in the channel.
+- When your work is complete, submit a PR and follow the instructions and submission guidelines mentioned on the Issue. We’ll review it and reach out if we need additional details.
+- After your PR is accepted and merged, we’ll notify you through the Discord community.
 
 ## Use of LLMs (ChatGPT, etc.)
 
@@ -40,6 +41,11 @@ Innovation | Novelty and creativity of the solution | 15%
 Usability & Documentation | Ease of use, clear instructions | 20%
 Impact & Reusability | Contribution’s value to the OM1 ecosystem | 15%
 Presentation | Quality of demo, screenshots, or video | 10%
+
+## Recognition
+
+We deeply value our contributors. To celebrate community effort, we’ll be introducing a contributor leaderboard to highlight those making an impact.
+In addition to visibility within the community, active contributors can also expect exclusive perks and rewards. We’re keeping the details under wraps for now, but early participants will be the first to benefit as the program evolves.
 
 ## License
 
