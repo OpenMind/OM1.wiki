@@ -1,5 +1,7 @@
 Our bounty program is designed to encourage community contributions to OM1. It's also a great way to build a relationship with the OpenMind team if you're interested in deeper involvement with the project.
 
+**Bounties are open to everyone. Multiple contributors can work on the same issue. Final acceptance is based on the quality and completeness of the submission, as decided by the OpenMind team.**
+
 ## The Process
 
 You can find currently available bounties on our [issue tracker](https://github.com/OpenmindAGI/OM1/issues?q=is%3Aissue+is%3Aopen).
