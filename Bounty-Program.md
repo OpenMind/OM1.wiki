@@ -14,7 +14,7 @@ Team Work (Hard & Extreme Only)
 
 ## The Process
 
-You can find currently available bounties on our [issue tracker](https://github.com/OpenmindAGI/OM1/issues?q=is%3Aissue+is%3Aopen).
+You can find currently available bounties on our [issue tracker](https://github.com/OpenMind/OM1/issues?q=state%3Aopen%20label%3Abounty).
 Each issue may have different requirements and scope, but the process to participate is consistent.
 
 ## Participation and submission Guidelines
