@@ -24,10 +24,10 @@ Each issue may have different requirements and scope, but the process to partici
 - We will provide credits to help you kickstart your journey with us.
 - To request credits:
   - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
-  - Join the [Telegram group](https://t.me/openminddev)
-  - Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n)
+  - Join the [Telegram group](https://t.me/openminddev) or Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n)
   - Comment on the issue you're interested to work on.
   - Once your identity is verified, we’ll provide credits. If you need more later, just ping us either on Discord/Telegram or the issue itself.
+  - Head over to [OpenMind Portal](https://portal.openmind.org/), to generate your API key.
 - When your work is complete, submit a PR and follow the instructions and submission guidelines mentioned on the Issue. We’ll review it and reach out if we need additional details.
 - After your PR is accepted and merged, we’ll reach out and notify you.
 
