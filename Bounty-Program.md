@@ -20,15 +20,16 @@ Each issue may have different requirements and scope, but the process to partici
 ## Participation and submission Guidelines
 
 - All contributions must be submitted via GitHub Issues/PRs. If there are any changes you will be informed. 
-- Communication and support occur on **Discord** and **Telegram**. 
-- To get started:
+- Communication and support occur on **Discord** and **Telegram**. You are free to join any of these channels or ask questions on concerned github issues.
+- We will provide credits to help you kickstart your journey with us.
+- To request credits:
   - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
-  - Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n), and we'll assign you Developer role.
-  - Once you are assigned the role, post in the #tech-support channel to ask for credits.
-  - Once your identity is verified, we’ll provide credits. If you need more later, just ping us in the channel.
   - Join the [Telegram group](https://t.me/openminddev)
+  - Join our [Discord Server](https://discord.com/invite/VUjpg4ef5n)
+  - Comment on the issue you're interested to work on.
+  - Once your identity is verified, we’ll provide credits. If you need more later, just ping us either on Discord/Telegram or the issue itself.
 - When your work is complete, submit a PR and follow the instructions and submission guidelines mentioned on the Issue. We’ll review it and reach out if we need additional details.
-- After your PR is accepted and merged, we’ll notify you through the Discord community.
+- After your PR is accepted and merged, we’ll reach out and notify you.
 
 ## Use of LLMs (ChatGPT, etc.)
 
