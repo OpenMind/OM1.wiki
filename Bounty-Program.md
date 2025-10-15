@@ -62,7 +62,7 @@ We deeply value our contributors. To celebrate community effort, we’ll be intr
 In addition to visibility within the community, active contributors can also expect exclusive perks and rewards. 
 We’re keeping the details under wraps for now, but early participants will be the first to benefit as the program evolves.
 
-Every contributor will be assigned a developer badge based on how much they contribute. Here's a glimpse of it.
+Every contributor will be assigned a developer badge based on their contribution. Here's a glimpse of it.
 <img width="442" height="359" alt="image" src="https://github.com/user-attachments/assets/c24cddb5-bb37-4113-a1be-9563c50da94a" />
 
 There will be 4 developer levels. Stay tuned for more upcoming details.
