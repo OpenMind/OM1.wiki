@@ -26,8 +26,8 @@ Each issue may have different requirements and scope, but the process to partici
   - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
   - Join the [Telegram group](https://t.me/openminddev) or Join our [Discord Server](https://discord.com/invite/openmind)
   - Comment on the issue you're interested to work on.
-  - Once your identity is verified, we’ll provide credits. If you need more later, just ping us either on Discord/Telegram or the issue itself.
-  - Head over to [OpenMind Portal](https://portal.openmind.org/), to generate your API key.
+  - Once your identity is verified, we’ll provide credits. If you run into any issues, just ping us either on Discord/Telegram or the issue itself.
+  - Head over to [OpenMind Portal](https://portal.openmind.org/), to create an account and generate your API key. **Please create your OM1 account with the same email you used for your GitHub and Google form — this helps us verify your participation easily!**
 - When your work is complete, submit a PR and follow the instructions and submission guidelines mentioned on the Issue. We’ll review it and reach out if we need additional details.
 - After your PR is accepted and merged, we’ll reach out and notify you.
 
