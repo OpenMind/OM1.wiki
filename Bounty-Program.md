@@ -73,7 +73,7 @@ All contributions must be licensed under the MIT License, consistent with the pr
 
 ## Tips for Success
 
-1. Read our [Developer Guide](https://docs.openmind.org/development/guide) before starting
+1. Read our [Developer Guide](https://docs.openmind.org/developing/1_get-started) before starting
 2. Follow our coding standards and documentation practices
 3. Test your code thoroughly
 4. Engage with maintainers if you have questions
