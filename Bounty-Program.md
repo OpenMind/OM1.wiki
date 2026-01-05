@@ -63,6 +63,7 @@ In addition to visibility within the community, active contributors can also exp
 We’re keeping the details under wraps for now, but early participants will be the first to benefit as the program evolves.
 
 Every contributor will be assigned a developer badge based on their contribution. Here's a glimpse of it.
+
 <img width="442" height="359" alt="image" src="https://github.com/user-attachments/assets/c24cddb5-bb37-4113-a1be-9563c50da94a" />
 
 There will be 4 developer levels. Stay tuned for more upcoming details.
@@ -74,7 +75,8 @@ All contributions must be licensed under the MIT License, consistent with the pr
 ## Tips for Success
 
 1. Read our [Developer Guide](https://docs.openmind.org/developing/1_get-started) before starting
-2. Follow our coding standards and documentation practices
-3. Test your code thoroughly
-4. Engage with maintainers if you have questions
-5. Keep your PR focused and well-documented
+2. Make sure you read [Contribution Guidelines](https://github.com/OpenMind/OM1/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/OpenMind/OM1/blob/main/.github/CODE_OF_CONDUCT.md)
+3. Follow our coding standards and documentation practices
+4. Test your code thoroughly
+5. Engage with maintainers if you have questions
+6. Keep your PR focused and well-documented
