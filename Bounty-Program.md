@@ -24,7 +24,7 @@ Each issue may have different requirements and scope, but the process to partici
 - We will provide credits to help you kickstart your journey with us.
 - To request credits:
   - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
-  - Join the [Telegram group](https://t.me/openminddev) or Join our [Discord Server](https://discord.com/invite/openmind)
+  - Join the [Telegram group](https://t.me/openminddev)
   - Comment on the issue you're interested to work on.
   - Once your identity is verified, we’ll provide credits. If you run into any issues, just ping us either on Discord/Telegram or the issue itself.
   - Head over to [OpenMind Portal](https://portal.openmind.org/), to create an account and generate your API key. **Please create your OM1 account with the same email you used for your GitHub and Google form — this helps us verify your participation easily!**
