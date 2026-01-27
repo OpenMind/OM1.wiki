@@ -20,7 +20,7 @@ Each issue may have different requirements and scope, but the process to partici
 ## Participation and submission Guidelines
 
 - All contributions must be submitted via GitHub Issues/PRs. If there are any changes you will be informed. 
-- Communication and support occur on **Discord** and **Telegram**. You are free to join any of these channels or ask questions on concerned github issues.
+- Communication and support occur on **GitHub Discussions**, **Discord** and **Telegram**. You are free to join any of these channels or ask questions on concerned GitHub issues.
 - We will provide credits to help you kickstart your journey with us.
 - To request credits:
   - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
@@ -28,8 +28,7 @@ Each issue may have different requirements and scope, but the process to partici
   - Comment on the issue you're interested to work on.
   - Once your identity is verified, we’ll provide credits. If you run into any issues, just ping us either on Discord/Telegram or the issue itself.
   - Head over to [OpenMind Portal](https://portal.openmind.org/), to create an account and generate your API key. **Please create your OM1 account with the same email you used for your GitHub and Google form — this helps us verify your participation easily!**
-- When your work is complete, submit a PR and follow the instructions and submission guidelines mentioned on the Issue. We’ll review it and reach out if we need additional details.
-- After your PR is accepted and merged, we’ll reach out and notify you.
+- When your work is complete, submit a PR and follow the instructions and submission guidelines mentioned on the Issue. We’ll review it and reach out if we need additional details before we merge it.
 
 ## Use of LLMs (ChatGPT, etc.)
 
@@ -62,11 +61,11 @@ We deeply value our contributors. To celebrate community effort, we’ll be intr
 In addition to visibility within the community, active contributors can also expect exclusive perks and rewards. 
 We’re keeping the details under wraps for now, but early participants will be the first to benefit as the program evolves.
 
-Every contributor will be assigned a developer badge based on their contribution. Here's a glimpse of it.
+Contributors will be assigned a developer badge with 4 different levels, based on their contribution. Here's a glimpse of it.
 
 <img width="442" height="359" alt="image" src="https://github.com/user-attachments/assets/c24cddb5-bb37-4113-a1be-9563c50da94a" />
 
-There will be 4 developer levels. Stay tuned for more upcoming details.
+Badges are a recognition mechanism based on impactful contributions, not the number of merged PRs. A merged PR does not automatically guarantee a badge. 
 
 ## License
 
