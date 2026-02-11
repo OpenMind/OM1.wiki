@@ -67,6 +67,8 @@ Contributors will be assigned a developer badge with 4 different levels, based o
 
 Badges are a recognition mechanism based on impactful contributions, not the number of merged PRs. A merged PR does not automatically guarantee a badge. 
 
+The evaluation process and specific metrics remain proprietary to prevent system exploitation and are adjusted at OpenMind’s discretion to ensure long-term fairness across various contribution types.
+
 ## License
 
 All contributions must be licensed under the MIT License, consistent with the project's licensing terms. For reference, see our [LICENSE](https://github.com/OpenmindAGI/OM1/blob/main/LICENSE) file.
