@@ -21,13 +21,11 @@ Each issue may have different requirements and scope, but the process to partici
 
 - All contributions must be submitted via GitHub Issues/PRs. If there are any changes you will be informed. 
 - Communication and support occur on **GitHub Discussions**, **Discord** and **Telegram**. You are free to join any of these channels or ask questions on concerned GitHub issues.
-- We will provide credits to help you kickstart your journey with us.
-- To request credits:
-  - Fill out the [Google Form](https://forms.gle/8uktz7uZK76pVgAJ9)
-  - Join the [Telegram group](https://t.me/openminddev)
-  - Comment on the issue you're interested to work on.
-  - Once your identity is verified, we’ll provide credits. If you run into any issues, just ping us either on Discord/Telegram or the issue itself.
-  - Head over to [OpenMind Portal](https://portal.openmind.org/), to create an account and generate your API key. **Please create your OM1 account with the same email you used for your GitHub and Google form — this helps us verify your participation easily!**
+- Every new account is offered 50 OMCU to kick start your journey with OM1.
+- Join the [Telegram group](https://t.me/openminddev)
+- Comment on the issue you're interested to work on.
+- If you run into any issues, just ping us either on Discord/Telegram or the issue itself.
+- Head over to [OpenMind Portal](https://portal.openmind.org/), to create an account and generate your API key. **Please create your OM1 account with the same email you used for your GitHub and Google form — this helps us verify your participation easily!**
 - When your work is complete, submit a PR and follow the instructions and submission guidelines mentioned on the Issue. We’ll review it and reach out if we need additional details before we merge it.
 
 ## Use of LLMs (ChatGPT, etc.)
